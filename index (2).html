@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine's Day for Sandra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== Global ===== */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #800020, #8B0000, #DC143C);
+  color: #FFD700;
+}
+
+/* Cursive Titles */
+.cursive {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.7em;
+}
+
+/* ===== Password Page ===== */
+#password-page {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #800020, #8B0000, #DC143C);
+  z-index: 10;
+  transition: 1s ease;
+}
+
+#password-page.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#password-message {
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#password-input {
+  padding: 10px;
+  font-size: 1.2em;
+  border: 2px solid #FFD700;
+  border-radius: 5px;
+  background: rgba(255,255,255,0.1);
+  color: #FFD700;
+  text-align: center;
+}
+
+#hint {
+  margin-top: 10px;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+#hint.show {
+  opacity: 1;
+}
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  font-size: 2em;
+  animation: float 6s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); opacity: 0.5; }
+  50% { transform: translateY(-120px); opacity: 1; }
+}
+
+/* ===== Main Site ===== */
+#main-site {
+  opacity: 0;
+  transition: 1.5s ease;
+}
+
+#main-site.show {
+  opacity: 1;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===== Hero Section with Image ===== */
+.hero-container {
+  position: relative;
+  margin-top: 40px;
+  display: inline-block;
+  animation: fadeIn 2s ease forwards;
+}
+
+.hero-container img {
+  width: 320px;
+  max-width: 90%;
+  border-radius: 25px;
+  border: 5px solid #FFD700;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+  transition: transform 0.6s ease;
+}
+
+.hero-container img:hover {
+  transform: scale(1.08);
+}
+
+/* Golden animated border glow */
+.hero-container::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  border-radius: 30px;
+  border: 3px solid #FFD700;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px #FFD700; }
+  to { box-shadow: 0 0 25px #FFD700; }
+}
+
+/* Floating hearts over image */
+.image-heart {
+  position: absolute;
+  font-size: 1.5em;
+  animation: float 5s infinite ease-in-out;
+}
+
+/* Love Letter */
+.letter {
+  background: rgba(0,0,0,0.4);
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+footer {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  text-align: center;
+}
+
+/* Fade In */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .cursive { font-size: 2em; }
+  .hero-container img { width: 250px; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Password Page -->
+<div id="password-page">
+  <div id="password-message" class="cursive">Only the most special heart can enter ❤️</div>
+  <input type="password" id="password-input" placeholder="Enter the name of my love">
+  <div id="hint">Hint: It's Sandra ❤️</div>
+
+  <div class="heart" style="left:10%">❤️</div>
+  <div class="heart" style="left:30%">💖</div>
+  <div class="heart" style="left:50%">❤️</div>
+  <div class="heart" style="left:70%">💖</div>
+  <div class="heart" style="left:90%">❤️</div>
+</div>
+
+<!-- Main Site -->
+<div id="main-site">
+
+<section>
+  <h1 class="cursive">To My Beautiful Sandra ❤️</h1>
+  <p>Every heartbeat whispers your name. Every moment feels magical because you are in my life.</p>
+
+  <div class="hero-container">
+    <img src="love.jpg" alt="Sandra and Andrew">
+
+    <div class="image-heart" style="top:-10px; left:20%;">❤️</div>
+    <div class="image-heart" style="bottom:-10px; right:20%;">💖</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="cursive">Why You Are Special</h2>
+  <p>You are my peace, my happiness, and my forever. Your smile lights up my darkest days, and your love gives my life meaning.</p>
+</section>
+
+<section>
+  <h2 class="cursive">A Message From Andrew</h2>
+  <div class="letter">
+    <p>
+      My love Sandra,<br><br>
+      From the moment you walked into my life, everything changed.
+      You are my greatest blessing and my sweetest dream.
+      I promise to always stand by your side, love you deeply,
+      and cherish every second with you.<br><br>
+      Forever yours,<br>
+      Andrew ❤️
+    </p>
+  </div>
+</section>
+
+<footer>
+  Made with love by Andrew for Sandra – Valentine's Day 2026
+</footer>
+
+</div>
+
+<script>
+const passwordPage = document.getElementById('password-page');
+const mainSite = document.getElementById('main-site');
+const passwordInput = document.getElementById('password-input');
+const hint = document.getElementById('hint');
+
+passwordInput.addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    if (passwordInput.value.toLowerCase() === 'sandra') {
+      passwordPage.classList.add('hidden');
+      mainSite.classList.add('show');
+    } else {
+      hint.classList.add('show');
+      setTimeout(() => hint.classList.remove('show'), 3000);
+    }
+  }
+});
+</script>
+
+</body>
+</html>
